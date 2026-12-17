@@ -1,0 +1,28 @@
+{
+  "name": "wonkka/wonkka-laravel",
+  "description": "The official Laravel package for the Wonkka API.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://wonkka.app/developers",
+  "support": { "source": "https://github.com/senit-labs/wonkka-laravel" },
+  "keywords": ["wonkka", "laravel", "api", "sdk", "whatsapp"],
+  "require": {
+    "php": ">=8.1",
+    "illuminate/http": "^10.0|^11.0|^12.0",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "wonkka/wonkka-php": "^1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Wonkka\\Laravel\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": ["Wonkka\\Laravel\\WonkkaServiceProvider"],
+      "aliases": {
+        "Wonkka": "Wonkka\\Laravel\\Facades\\Wonkka"
+      }
+    }
+  }
+}

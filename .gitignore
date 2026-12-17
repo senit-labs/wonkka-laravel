@@ -1,0 +1,4 @@
+/vendor/
+/e2e/vendor/
+composer.lock
+/_siblings/
