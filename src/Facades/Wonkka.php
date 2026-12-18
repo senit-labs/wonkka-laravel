@@ -18,6 +18,7 @@ use Illuminate\Support\Facades\Facade;
  * @method static \Wonkka\Resources\Products products()
  * @method static \Wonkka\Resources\Discounts discounts()
  * @method static \Wonkka\Resources\Customers customers()
+ * @method static \Wonkka\Resources\Records records()
  * @method static \Wonkka\Resources\Conversations conversations()
  * @method static \Wonkka\Resources\Surveys surveys()
  * @method static \Wonkka\Resources\Assistant assistant()
