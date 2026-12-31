@@ -30,6 +30,7 @@ use Illuminate\Support\Facades\Facade;
  * @method static \Wonkka\Resources\Access access()
  * @method static \Wonkka\Resources\Payments payments()
  * @method static \Wonkka\Resources\WorkOrders workOrders()
+ * @method static \Wonkka\Resources\DiningRoom diningRoom()
  * @method static \Wonkka\Resources\Invoices invoices()
  * @method static \Wonkka\Resources\Webhooks webhooks()
  * @method static \Wonkka\Resources\Events events()
